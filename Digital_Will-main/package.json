@@ -1,0 +1,19 @@
+{
+  "name": "digital-will-ai",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "start": "node server/server.js",
+    "build": "npm run build --workspace client",
+    "install:all": "npm install --workspaces --include-workspace-root",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.1",
+    "prettier": "^3.3.3"
+  }
+}
