@@ -4,23 +4,8 @@
 
 **Secure • Intelligent • Legally Aware • Privacy-First • Future-Ready**
 
-👨‍💻 Team Information
 🏆 Team Name : **MASTERS OF NONE**
 
-👑 Team Lead :Nithyalakshmi
-
-
-
-**👥 Team Members**
-1.Nithyalakshmi (Team Lead)
-
-2.Nithya Devi
-
-3.Sai Dharshini P.
-
-4.Sarjaan S. N.
-
-5.S. Vaishnavi
 
 🚀 Hackathon Details
 Event	Details
